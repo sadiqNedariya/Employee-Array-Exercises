@@ -27,11 +27,11 @@ const employee = [
 console.log(employee);
 
 
-// const itEmployees = employee.filter((emp) => {
-//     return emp.department === "IT";
-// });
+const itEmployees = employee.filter((emp) => {
+    return emp.department === "IT";
+});
 
-// console.log(itEmployees);
+console.log(itEmployees);
 
 
 // const totalSalary = employee.reduce((total, emp) => {
